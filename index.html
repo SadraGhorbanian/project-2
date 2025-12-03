@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>Ultra Todo - Clean Version</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- پس‌زمینه انیمیشنی -->
+  <div class="bg-wave"></div>
+
+  <!-- محتوای اصلی -->
+  <div class="container">
+
+    <div class="card">
+      
+      <header>
+        <h1>لیست کارها</h1>
+
+        <!-- سوئیچ تم -->
+        <label class="switch">
+          <input type="checkbox" id="themeToggle">
+          <span class="slider"></span>
+        </label>
+      </header>
+
+      <div class="input-area">
+        <input id="taskInput" type="text" placeholder="کار جدید...">
+        <button class="add-btn" onclick="addTask()">افزودن</button>
+      </div>
+
+      <div class="progress">
+        <span id="progressText">۰ کار انجام شده</span>
+        <div class="progress-bar">
+          <div id="progressFill"></div>
+        </div>
+      </div>
+
+      <ul id="taskList" class="task-list"></ul>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
